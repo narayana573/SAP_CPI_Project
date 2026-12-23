@@ -535,3 +535,12 @@ Always use **Assign Message** inside a Fault Rule to return a consistent, consum
 > - For any architecture question, mention **preventing backend bypass** as a critical step — it shows senior-level thinking.
 > - Know the **Trace/Debug tool** — interviewers love asking how you'd troubleshoot a live issue.
 > - Understand the difference between **proxy latency** and **target latency** — it immediately shows you can read the analytics dashboard.
+
+
+<img width="1071" height="467" alt="image" src="https://github.com/user-attachments/assets/48c23f8e-24cc-46e7-a581-dce77dc8ba20" />
+
+##In the below Image We configure the IFLOW clinetid & clientsecret 
+<img width="1451" height="921" alt="image" src="https://github.com/user-attachments/assets/7e0fdf3d-b00b-4aae-a752-5b26bc2019f8" />
+<img width="1875" height="887" alt="image" src="https://github.com/user-attachments/assets/340cdd5b-82d4-4cc0-9187-886440f49cd3" />
+
+
