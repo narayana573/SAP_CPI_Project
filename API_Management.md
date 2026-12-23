@@ -542,5 +542,6 @@ Always use **Assign Message** inside a Fault Rule to return a consistent, consum
 ##In the below Image We configure the IFLOW clinetid & clientsecret 
 <img width="1451" height="921" alt="image" src="https://github.com/user-attachments/assets/7e0fdf3d-b00b-4aae-a752-5b26bc2019f8" />
 <img width="1875" height="887" alt="image" src="https://github.com/user-attachments/assets/340cdd5b-82d4-4cc0-9187-886440f49cd3" />
+<img width="1901" height="821" alt="image" src="https://github.com/user-attachments/assets/96ebd91d-6fde-491a-9353-0e0c2321014a" />
 
 
